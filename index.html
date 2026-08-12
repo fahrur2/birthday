@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>For Your Birthday ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hearts" id="hearts"></div>
+
+<main id="app">
+
+<!-- PIN -->
+<section class="page active" id="pinPage">
+  <div class="pink-grid"></div>
+  <div class="pin-card">
+    <div class="mini-bow">🎀</div>
+    <p class="eyebrow">a little birthday surprise</p>
+    <h1>For the birthday girl</h1>
+    <p class="pin-copy">Masukkin tanggal lahirmu yaa ♡</p>
+    <div class="pin-dots" id="pinDots">
+      <i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
+    <div class="keypad">
+      <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+      <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+      <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+      <button class="soft" data-key="clear">⌫</button><button data-key="0">0</button><button class="soft" data-key="go">♡</button>
+    </div>
+    <p class="pin-error" id="pinError"></p>
+  </div>
+</section>
+
+<!-- COVER -->
+<section class="page cover-page" id="coverPage">
+  <div class="confetti">✦　♡　✧　♡　✦</div>
+  <div class="cover-inner">
+    <div class="ribbon-top">a tiny gift for you</div>
+    <div class="cake">🎂</div>
+    <p class="eyebrow">today is all about you</p>
+    <h2>Happy<br><em>Birthday!</em></h2>
+    <p class="cover-text">Because a normal birthday wish would be way too boring. 🎀</p>
+    <button class="pink-btn" data-next="letterPage">open your card ♡</button>
+  </div>
+</section>
+
+<!-- LETTER -->
+<section class="page paper-page" id="letterPage">
+  <div class="paper-card">
+    <div class="paper-tape"></div>
+    <div class="paper-corner">♡</div>
+    <p class="paper-label">DEAR BIRTHDAY GIRL</p>
+    <h2>Hey, Nurul Fuji Muslimah! 🎀</h2>
+    <p>Happy Birthday! Semoga di umur yang baru ini kamu dapat banyak hal baik, banyak alasan buat senyum, dan tentunya banyak momen yang bikin kamu bilang, “wah, hidup ternyata lumayan seru.”</p>
+    <p>asikk nambahh tuaa nihh kamuu, udah kepala dua ciee, semoga di umurmu yg sekarang ini semua yg kamu impikan bisa tercapai </p>
+    <p class="small">hahaha, semoga aku jadi orang pertama yaa yg ngucapin kamuu</p>
+    <div class="signature">— from orang yg belum lama kamu kenal ♡</div>
+  </div>
+  <button class="next-btn" data-next="girlPage">there's more →</button>
+</section>
+
+<!-- BIRTHDAY GIRL -->
+<section class="page girl-page" id="girlPage">
+  <div class="girl-decor left">♡</div><div class="girl-decor right">✿</div>
+  <div class="girl-inner">
+    <p class="eyebrow">today's main character</p>
+    <h2>It's your<br><em>day!</em></h2>
+    <div class="name-card">
+      <span>01</span><strong>birthday nyunyun</strong><small>make a wish for the next year, okay?.</small>
+    </div>
+    <p class="girl-copy">Hari ini kamu bebas menikmati perhatian, makan enak, foto sebanyak-banyaknya, dan pura-pura nggak bertambah umur nikmatii hari spesialmu ini. 🎀</p>
+    <button class="next-btn" data-next="reasonsPage">keep going →</button>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section class="page reasons-page" id="reasonsPage">
+  <div class="reasons-inner">
+    <p class="eyebrow">a few things</p>
+    <h2>Why this year<br>should be <em>good.</em></h2>
+    <div class="reason-grid">
+      <article><b>01</b><span>✿</span><h3>More good days</h3><p>Semoga hari baik datang lebih sering daripada hari yang bikin pusing.</p></article>
+      <article><b>02</b><span>♡</span><h3>More little wins</h3><p>Hal-hal kecil yang kamu tunggu semoga satu-satu mulai kejadian.</p></article>
+      <article><b>03</b><span>✦</span><h3>More memories</h3><p>Semoga kita punya banyak cerita random yang nantinya seru buat diingat.</p></article>
+    </div>
+    <button class="next-btn" data-next="memoryPage">and here's the fun part →</button>
+  </div>
+</section>
+
+<!-- MEMORIES 6 -->
+<section class="page memory-page" id="memoryPage">
+  <div class="memory-head">
+    <button class="back-btn" data-next="reasonsPage">← back</button>
+    <p class="eyebrow">little memories</p>
+    <h2>Six moments<br><em>worth keeping.</em></h2>
+    <p>Enam foto yg selalu bikin aku semangat menjalani hari. ♡</p>
+  </div>
+  <div class="memory-board">
+    <button class="memory m1" data-img="assets/photos/1.jpeg"><img src="assets/photos/1.jpeg"><span>01 · lucuuu</span></button>
+    <button class="memory m2" data-img="assets/photos/2.jpeg"><img src="assets/photos/2.jpeg"><span>02 · cantikkk</span></button>
+    <button class="memory m3" data-img="assets/photos/3.jpeg"><img src="assets/photos/3.jpeg"><span>03 · imuttt</span></button>
+    <button class="memory m4" data-img="assets/photos/4.jpeg"><img src="assets/photos/4.jpeg"><span>04 · maniss</span></button>
+    <button class="memory m5" data-img="assets/photos/5.jpeg"><img src="assets/photos/5.jpeg"><span>05 · taun putrii</span></button>
+    <button class="memory m6" data-img="assets/photos/6.jpeg"><img src="assets/photos/6.jpeg"><span>06 · bidadari</span></button>
+  </div>
+  <button class="next-btn" data-next="flowerPage">next little surprise →</button>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox"><button id="closeLightbox">×</button><img id="lightImg"></div>
+
+<!-- FLOWERS -->
+<section class="page flower-page" id="flowerPage">
+  <button class="back-btn light" data-next="memoryPage">← back</button>
+  <div class="flower-art">
+    <div class="stem st1"></div><div class="stem st2"></div><div class="stem st3"></div><div class="stem st4"></div>
+    <div class="bloom b1"><i></i><i></i><i></i><i></i><i></i><b>✿</b></div>
+    <div class="bloom b2"><i></i><i></i><i></i><i></i><i></i><b>♡</b></div>
+    <div class="bloom b3"><i></i><i></i><i></i><i></i><i></i><b>✿</b></div>
+    <div class="bloom b4"><i></i><i></i><i></i><i></i><i></i><b>♡</b></div>
+    <div class="leaf lf1"></div><div class="leaf lf2"></div><div class="leaf lf3"></div>
+    <div class="flower-ribbon">for you</div>
+  </div>
+  <div class="flower-copy">
+    <p class="eyebrow">a bouquet that won't die</p>
+    <h2>Flowers<br><em>for you.</em></h2>
+    <p>aku memberikanmu bunga bukan hanya karena hari ini spesial, tapi karena kamu selali spesial bagi aku, setiap kelopaknya mengingatkanku pada hal hal kecil yg ada di dirimu, yaitu senyummu, tawamu.
+      bunga aslinya nanti yaa pas kita ketemu 🌷</p>
+    <p>terimakasih udah menjadi perempuan yg hebat untuk dirimu sendiri.</p>
+    <button class="next-btn" data-next="musicPage">one more thing →</button>
+  </div>
+</section>
+
+<!-- MUSIC -->
+<section class="page music-page" id="musicPage">
+  <button class="back-btn light" data-next="flowerPage">← back</button>
+  <div class="music-inner">
+    <p class="eyebrow">press play</p>
+    <h2>A song for<br><em>your day.</em></h2>
+    <div class="vinyl-wrap"><div class="vinyl" id="vinyl"><div class="label">FOR<br>YOU</div></div><div class="needle"></div></div>
+    <h3>About You </h3>
+    <p class="song-note">lagu dariku untuk dirimu<b>    </b>hehe aku ngga tau lagu fav kamu </p>
+    <audio id="audio" src="assets/music/aww.mp3"></audio>
+    <button class="play" id="play">▶</button>
+    <div class="bar"><i id="bar"></i></div>
+    <button class="next-btn light-next" data-next="finalPage">finish the surprise →</button>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section class="page final-page" id="finalPage">
+  <div class="final-sparkles">✦ ✧ ♡ ✦ ✧ ♡ ✦</div>
+  <p class="eyebrow">one last thing</p>
+  <h2>Happy<br><em>Birthday.</em></h2>
+  <div class="final-paper">
+    <p>Semoga umur yang baru ini membawa lebih banyak hal yang bikin kamu bahagia.</p>
+    <p>Semoga kamu selalu punya alasan untuk tersenyum, orang-orang baik di sekitarmu, dan keberanian untuk ngejar hal-hal yang kamu mau.</p>
+    <p>semoga perkuliahan kamu lancar yaa, semoga kita bisa terus barenggg berbagi suka duka senang happy, jangan sampe asing begitu aja okee.</p>
+    <strong>Have the loveliest birthday, birthday nuyull. 🎀</strong>
+    <div class="final-sign">maaff yaa akuu cumaa bisa ngasih ini doang dihari spesialmu ♡</div>
+  </div>
+  <button class="restart" id="restart">↻ see it again</button>
+</section>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
